@@ -23,7 +23,7 @@ public class JavaGuia4_6 {
 
         printArray(n, array);
         
-        System.out.print(isMagic);
+        System.out.print(isMagic); // retorna isMagic;
         
     }
 
